@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The personal website of Heba Sami Sayed, a front-end developer.">
+  <title>Heba Sami Sayed | Front-End Developer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section class="cinematic-intro is-playing" aria-label="Cinematic portfolio introduction" aria-hidden="false">
+    <div class="cinema-grain" aria-hidden="true"></div>
+    <div class="cinema-light" aria-hidden="true"></div>
+    <div class="cinema-orbit cinema-orbit-one" aria-hidden="true"></div>
+    <div class="cinema-orbit cinema-orbit-two" aria-hidden="true"></div>
+    <div class="cinema-sphere" aria-hidden="true"></div>
+    <div class="cinema-frames" aria-hidden="true">
+      <figure class="cinema-frame cinema-frame-one">
+        <img src="assets/projects/yummy-restaurant.png" alt="">
+        <figcaption>01 / DIGITAL EXPERIENCE</figcaption>
+      </figure>
+      <figure class="cinema-frame cinema-frame-two">
+        <img src="assets/projects/ecommerce-storefront.png" alt="">
+        <figcaption>02 / INTERACTIVE DESIGN</figcaption>
+      </figure>
+    </div>
+    <div class="cinema-portrait" aria-hidden="true">
+      <img src="assets/heba-profile-2026.png" alt="">
+    </div>
+    <div class="cinema-copy">
+      <p class="cinema-kicker">AN ORIGINAL DIGITAL SHOWREEL <span>2026</span></p>
+      <h2 class="cinema-title" id="cinematic-title">
+        <span>HEBA SAMI</span>
+        <em>SAYED</em>
+      </h2>
+      <p class="cinema-subtitle">Ideas don't sit still.</p>
+      <div class="cinema-credits">
+        <span>FRONT-END DEVELOPER</span>
+        <span>DESIGN <i>×</i> MOTION <i>×</i> CODE</span>
+      </div>
+    </div>
+    <div class="cinema-letterbox cinema-letterbox-top" aria-hidden="true"></div>
+    <div class="cinema-letterbox cinema-letterbox-bottom" aria-hidden="true"></div>
+    <div class="cinema-timeline" aria-hidden="true"><span></span></div>
+    <button class="cinema-skip" type="button">Skip intro <span aria-hidden="true">↗</span></button>
+  </section>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+    <a class="whatsapp-float" href="https://wa.me/201229640885?text=Hello%20Heba%2C%20I%27d%20like%20to%20talk%20about%20a%20project" target="_blank" rel="noopener noreferrer" aria-label="Start a WhatsApp conversation with Heba">
+      <span class="whatsapp-float-icon" aria-hidden="true">
+        <svg viewBox="0 0 32 32" role="img" focusable="false">
+          <path d="M16.04 3.2A12.78 12.78 0 0 0 5.18 22.66L3.2 29.8l7.3-1.91A12.81 12.81 0 1 0 16.04 3.2Zm0 23.23c-2.18 0-4.31-.62-6.15-1.78l-.44-.26-4.33 1.13 1.16-4.22-.29-.43a10.25 10.25 0 1 1 10.05 5.56Zm5.62-7.68c-.31-.16-1.82-.9-2.1-.99-.28-.1-.49-.16-.69.15-.21.31-.8.99-.98 1.2-.18.21-.36.23-.67.08-.31-.16-1.31-.48-2.49-1.54-.92-.82-1.54-1.84-1.72-2.15-.18-.31-.02-.48.13-.63.14-.14.31-.36.46-.54.16-.18.21-.31.31-.52.1-.21.05-.39-.03-.54-.08-.16-.69-1.67-.95-2.28-.25-.6-.51-.52-.69-.53h-.59c-.21 0-.54.08-.82.39-.28.31-1.08 1.05-1.08 2.57 0 1.51 1.1 2.98 1.25 3.18.16.21 2.17 3.31 5.25 4.64.73.31 1.31.5 1.75.64.74.23 1.41.2 1.94.12.59-.09 1.82-.75 2.08-1.47.26-.72.26-1.34.18-1.47-.08-.13-.28-.21-.59-.36Z"/>
+        </svg>
+      </span>
+    </a>
+  <div class="page-shell">
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="Heba Sami Sayed - Home">
+          <img class="brand-logo" src="assets/heba-logo-green.png" alt="Heba Sami Sayed">
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+          <span class="menu-toggle-label">Menu</span>
+          <span class="menu-toggle-icon" aria-hidden="true"><i></i><i></i></span>
+        </button>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Toggle color theme">
+          <span class="theme-toggle-sun" aria-hidden="true">☀</span>
+          <span class="theme-toggle-moon" aria-hidden="true">☾</span>
+        </button>
+        <div class="nav-links" id="primary-navigation">
+          <a class="nav-link active" href="#home">Home</a>
+          <a class="nav-link" href="#about-me">About</a>
+          <a class="nav-link" href="#projects">Projects</a>
+          <a class="nav-link" href="#skills">Skills</a>
+          <a class="nav-link" href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> HELLO, I'M HEBA</p>
+          <h1 id="hero-title">Heba Sami <span>Sayed.</span></h1>
+          <p class="hero-role">Front-End Developer <span class="role-divider">/</span> Creative thinker</p>
+          <p class="hero-description">
+            I turn ideas into thoughtful digital experiences, building
+            responsive websites with clarity, care, and a little creativity.
+          </p>
+          <a class="hero-link" href="#about-me">
+            <span>Get to know me</span>
+            <span class="link-arrow" aria-hidden="true">→</span>
+          </a>
+          <p class="hero-note"><span class="note-line"></span> Thoughtful by design. Made for the web.</p>
+          <button class="watch-intro" type="button">
+            <span aria-hidden="true">↻</span> Replay cinematic intro
+          </button>
+        </div>
+
+        <div class="hero-art">
+          <div class="art-grid"></div>
+          <div class="art-glow"></div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="orb"></div>
+          <div class="visual-index"><span>01</span> / DIGITAL CRAFT</div>
+          <div class="floating-window showcase-window">
+            <div class="window-topbar">
+              <span class="window-dots"><i></i><i></i><i></i></span>
+              <span>hebasami.dev / portfolio</span>
+              <span class="window-menu">↗</span>
+            </div>
+            <div class="showcase-content">
+              <div class="code-panel">
+                <div class="panel-label"><span>index.html</span><span>HTML</span></div>
+                <div class="code-lines" aria-label="Example HTML code">
+                  <div class="code-line"><span class="line-number">01</span><code><span class="code-tag">&lt;section</span> <span class="code-attr">class</span>=<span class="code-string">"hero"</span><span class="code-tag">&gt;</span></code></div>
+                  <div class="code-line"><span class="line-number">02</span><code>&nbsp;&nbsp;<span class="code-tag">&lt;p&gt;</span>Hello, Heba!<span class="code-tag">&lt;/p&gt;</span></code></div>
+                  <div class="code-line"><span class="line-number">03</span><code>&nbsp;&nbsp;<span class="code-tag">&lt;h1&gt;</span>Ideas into...<span class="code-tag">&lt;/h1&gt;</span></code></div>
+                  <div class="code-line"><span class="line-number">04</span><code>&nbsp;&nbsp;<span class="code-tag">&lt;a</span> <span class="code-attr">href</span>=<span class="code-string">"#work"</span><span class="code-tag">&gt;</span>My work<span class="code-tag">&lt;/a&gt;</span></code></div>
+                  <div class="code-line"><span class="line-number">05</span><code><span class="code-tag">&lt;/section&gt;</span></code></div>
+                </div>
+                <span class="code-cursor" aria-hidden="true"></span>
+              </div>
+              <div class="preview-panel">
+                <div class="preview-label"><span></span> PAGE PREVIEW</div>
+                <div class="preview-page">
+                  <div class="preview-nav">
+                    <span class="preview-brand">HS.</span>
+                    <span class="preview-menu-lines"><i></i><i></i><i></i></span>
+                  </div>
+                  <div class="preview-copy">
+                    <span class="preview-eyebrow">FRONT-END DEVELOPER</span>
+                    <strong>Ideas into<br><em>experiences.</em></strong>
+                    <span class="preview-link">EXPLORE MY WORK <b>↗</b></span>
+                  </div>
+                  <span class="preview-orb" aria-hidden="true"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="art-label label-top"><span class="label-star">✳</span> CREATIVE<br>DEVELOPMENT</div>
+          <div class="art-label label-bottom">CODE <span>×</span> EXPERIENCE</div>
+          <div class="art-caption"><span class="caption-line"></span> BUILT WITH INTENTION</div>
+        </div>
+      </section>
+
+      <section class="about-section" id="about-me" aria-labelledby="about-title">
+        <figure class="about-portrait">
+          <img src="assets/heba-profile-2026.png" alt="Heba Sami Sayed, front-end developer" loading="lazy" decoding="async">
+          <span class="about-experience-badge">
+            <strong>01</strong>
+            <span>YEAR<br>EXPERIENCE</span>
+          </span>
+          <figcaption>HEBA SAMI SAYED <span>FRONT-END DEVELOPER</span></figcaption>
+        </figure>
+
+        <div class="about-heading">
+          <p class="section-kicker"><span></span> About me</p>
+          <h2 id="about-title">A year of building.<br><em>A lifetime of curiosity.</em></h2>
+        </div>
+
+        <div class="about-story">
+          <p class="about-lead">
+            I am a front-end developer with <strong>1 year of hands-on experience</strong>,
+            turning ideas into clean, responsive, and engaging digital experiences.
+          </p>
+          <p>
+            I enjoy the space where thoughtful design meets solid code. From structured
+            layouts to the smallest interaction, I focus on details that make websites feel
+            natural, accessible, and easy to use.
+          </p>
+          <div class="about-actions">
+            <a class="text-link" href="#projects">Explore my work <span>↗</span></a>
+            <a class="text-link muted-link" href="#contact">Let's connect <span>→</span></a>
+          </div>
+        </div>
+
+        <div class="skills-panel" id="skills">
+          <div class="skills-heading">
+            <div>
+              <p class="skills-kicker"><span></span> Expertise <b>04</b></p>
+              <h3>Tools I use to turn ideas into <em>digital experiences.</em></h3>
+            </div>
+            <span class="skills-status">Always learning</span>
+          </div>
+          <div class="skills-grid">
+            <article class="skill-card">
+              <div class="skill-card-top">
+                <span class="skill-icon" aria-hidden="true">&lt;/&gt;</span>
+                <span class="skill-index">01</span>
+              </div>
+              <p class="skill-category">Development</p>
+              <h3>HTML &amp; CSS</h3>
+              <p>Semantic structure, modern layouts, and responsive design.</p>
+              <div class="skill-footer">
+                <div class="skill-meter"><span style="--level: 92%"></span></div>
+                <strong>92%</strong>
+              </div>
+            </article>
+            <article class="skill-card">
+              <div class="skill-card-top">
+                <span class="skill-icon skill-icon-js" aria-hidden="true">JS</span>
+                <span class="skill-index">02</span>
+              </div>
+              <p class="skill-category">Programming</p>
+              <h3>JavaScript</h3>
+              <p>Interactive interfaces and dynamic user experiences.</p>
+              <div class="skill-footer">
+                <div class="skill-meter"><span style="--level: 78%"></span></div>
+                <strong>78%</strong>
+              </div>
+            </article>
+            <article class="skill-card">
+              <div class="skill-card-top">
+                <span class="skill-icon" aria-hidden="true">UX</span>
+                <span class="skill-index">03</span>
+              </div>
+              <p class="skill-category">Design</p>
+              <h3>UI / UX</h3>
+              <p>Visual hierarchy, usability, and thoughtful details.</p>
+              <div class="skill-footer">
+                <div class="skill-meter"><span style="--level: 84%"></span></div>
+                <strong>84%</strong>
+              </div>
+            </article>
+            <article class="skill-card">
+              <div class="skill-card-top">
+                <span class="skill-icon" aria-hidden="true">↗</span>
+                <span class="skill-index">04</span>
+              </div>
+              <p class="skill-category">Collaboration</p>
+              <h3>Git &amp; GitHub</h3>
+              <p>Version control, collaboration, and clean workflows.</p>
+              <div class="skill-footer">
+                <div class="skill-meter"><span style="--level: 74%"></span></div>
+                <strong>74%</strong>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="tool-strip" aria-label="Tools and technologies">
+          <span>Tools I work with</span>
+          <div class="tool-list">
+            <b><i aria-hidden="true">V</i>VS Code</b>
+            <b><i aria-hidden="true">F</i>Figma</b>
+            <b><i aria-hidden="true">G</i>Git</b>
+            <b><i aria-hidden="true">R</i>Responsive Design</b>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects-section" id="projects" aria-labelledby="projects-title">
+        <div class="projects-heading">
+          <div>
+            <p class="section-kicker"><span></span> Selected projects <b>02</b></p>
+            <h2 id="projects-title">A few things I've <em>built.</em></h2>
+          </div>
+          <p class="projects-intro">
+            Two featured builds. Thoughtful design, responsive details, and clear paths from first impression to action.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <a class="project-visual" href="https://yummy-project-kappa.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open Yummy Restaurant live preview">
+              <img class="project-screenshot" src="assets/projects/yummy-restaurant.png" alt="Yummy Restaurant project preview" loading="lazy" decoding="async">
+              <span class="project-art-tag">RESTAURANT WEBSITE</span>
+              <span class="project-featured">FEATURED PROJECT</span>
+            </a>
+            <div class="project-info">
+              <div class="project-meta"><span>01 / RESTAURANT</span><span>HTML · CSS</span></div>
+              <h3>Yummy Restaurant</h3>
+              <p>A polished restaurant experience with a food-focused layout, smooth navigation, and clear calls to reservation.</p>
+              <ul class="project-highlights" aria-label="Yummy project highlights">
+                <li>Responsive menu</li>
+                <li>Chef profiles</li>
+                <li>Gallery &amp; booking</li>
+              </ul>
+              <div class="project-actions">
+                <a href="https://yummy-project-kappa.vercel.app" target="_blank" rel="noopener noreferrer">Live preview <span>↗</span></a>
+                <a href="https://github.com/hebasami26/yummy-project" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <a class="project-visual" href="https://live-demo-cyan.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open E-commerce Storefront live preview">
+              <img class="project-screenshot" src="assets/projects/ecommerce-storefront.png" alt="E-commerce Storefront project preview" loading="lazy" decoding="async">
+              <span class="project-art-tag">ONLINE STORE</span>
+            </a>
+            <div class="project-info">
+              <div class="project-meta"><span>02 / E-COMMERCE</span><span>HTML · CSS GRID</span></div>
+              <h3>E-commerce Storefront</h3>
+              <p>
+                A clean storefront built around a CSS Grid layout, featuring product collections, new arrivals, and promotional sections.
+                A focused, enjoyable build that left room to explore fresh ideas while keeping browsing clear.
+              </p>
+              <ul class="project-highlights" aria-label="Storefront highlights">
+                <li>CSS Grid layout</li>
+                <li>Featured collections</li>
+                <li>New arrivals</li>
+              </ul>
+              <div class="project-actions">
+                <a href="https://live-demo-cyan.vercel.app" target="_blank" rel="noopener noreferrer">Live preview <span>↗</span></a>
+                <a href="https://github.com/hebasami26/live-demo" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="contact-orb" aria-hidden="true"></div>
+        <div class="contact-copy">
+          <p class="section-kicker"><span></span> Get in touch</p>
+          <p class="contact-status"><span aria-hidden="true"></span> Open to opportunities</p>
+          <h2 id="contact-title">Have an idea?<br><em>Let's make it real.</em></h2>
+          <p>I am open to front-end roles, collaborations, and thoughtful web projects. Have an idea in mind? I would love to hear about it.</p>
+        </div>
+        <div class="contact-card">
+          <p>Send me a message</p>
+          <form class="contact-form">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" autocomplete="name" placeholder="Your name" required>
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="4" placeholder="Tell me about your project..." required></textarea>
+            </label>
+            <button class="contact-submit" type="submit">Send message <span aria-hidden="true">↗</span></button>
+          </form>
+          <div class="contact-direct" aria-label="Direct contact options">
+            <a href="mailto:hs5772057@gmail.com">Email</a>
+            <a href="https://www.linkedin.com/in/heba-samy-0a5058289" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://wa.me/201229640885" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <div class="footer-brand">
+          <strong>HS.</strong>
+          <p>© <span id="current-year">2026</span> Heba Sami Sayed</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#about-me">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <p class="footer-tagline">Designed &amp; built with intention.</p>
+        <a class="footer-top-link" href="#home" aria-label="Back to top">Top <span aria-hidden="true">↑</span></a>
+      </footer>
+    </main>
+  </div>
+  <script src="script.js" defer></script>
+</body>
+</html>
